@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Contemporary Savannah Cadence">
+  <title>Contemporary Savannah Cadence</title>
+  <rect width="800" height="800" fill="#FAF7F0"/>
+  <rect x="40" y="40" width="180" height="180" fill="#FAF7F0" stroke="#172554" stroke-width="2"/>
+  <path d="M 40 220 L 40 40 A 180 180 0 0 1 220 220 Z" fill="#172554"/>
+  <path d="M 40 220 L 40 100 A 120 120 0 0 1 160 220 Z" fill="#C9A45C"/>
+  <circle cx="175" cy="85" r="22" fill="#B65D3A"/>
+  <rect x="220" y="40" width="180" height="180" fill="#F2ECE0" stroke="#172554" stroke-width="2"/>
+  <polygon points="220,40 400,40 310,130" fill="#8A9A78"/>
+  <polygon points="220,220 400,220 310,130" fill="#172554"/>
+  <polygon points="310,86 354,130 310,174 266,130" fill="#C9A45C" stroke="#FAF7F0" stroke-width="3"/>
+  <rect x="400" y="40" width="180" height="180" fill="#FAF7F0" stroke="#172554" stroke-width="2"/>
+  <path d="M 400 220 L 400 40 A 180 180 0 0 1 580 220 Z" fill="#172554"/>
+  <path d="M 400 220 L 400 100 A 120 120 0 0 1 520 220 Z" fill="#C9A45C"/>
+  <circle cx="535" cy="85" r="22" fill="#B65D3A"/>
+  <rect x="580" y="40" width="180" height="180" fill="#F2ECE0" stroke="#172554" stroke-width="2"/>
+  <polygon points="580,40 760,40 670,130" fill="#8A9A78"/>
+  <polygon points="580,220 760,220 670,130" fill="#172554"/>
+  <polygon points="670,86 714,130 670,174 626,130" fill="#C9A45C" stroke="#FAF7F0" stroke-width="3"/>
+  <rect x="40" y="220" width="180" height="180" fill="#F2ECE0" stroke="#172554" stroke-width="2"/>
+  <path d="M 40 400 A 90 90 0 0 1 220 400 Z" fill="#B65D3A"/>
+  <line x1="56" y1="232" x2="204" y2="232" stroke="#172554" stroke-width="2.5"/>
+  <line x1="56" y1="244" x2="204" y2="244" stroke="#172554" stroke-width="2.5"/>
+  <line x1="56" y1="256" x2="204" y2="256" stroke="#172554" stroke-width="2.5"/>
+  <line x1="56" y1="268" x2="204" y2="268" stroke="#172554" stroke-width="2.5"/>
+  <line x1="56" y1="280" x2="204" y2="280" stroke="#172554" stroke-width="2.5"/>
+  <line x1="56" y1="292" x2="204" y2="292" stroke="#172554" stroke-width="2.5"/>
+  <line x1="56" y1="304" x2="204" y2="304" stroke="#172554" stroke-width="2.5"/>
+  <circle cx="130" cy="366" r="28" fill="#FAF7F0"/>
+  <rect x="220" y="220" width="180" height="180" fill="#FAF7F0" stroke="#172554" stroke-width="2"/>
+  <rect x="238" y="238" width="54" height="144" fill="#C9A45C"/>
+  <rect x="328" y="238" width="54" height="144" fill="#B65D3A"/>
+  <circle cx="310" cy="254" r="7" fill="#172554"/>
+  <circle cx="310" cy="282" r="7" fill="#172554"/>
+  <circle cx="310" cy="310" r="7" fill="#172554"/>
+  <circle cx="310" cy="338" r="7" fill="#172554"/>
+  <circle cx="310" cy="366" r="7" fill="#172554"/>
+  <rect x="400" y="220" width="180" height="180" fill="#F2ECE0" stroke="#172554" stroke-width="2"/>
+  <path d="M 400 400 A 90 90 0 0 1 580 400 Z" fill="#B65D3A"/>
+  <line x1="416" y1="232" x2="564" y2="232" stroke="#172554" stroke-width="2.5"/>
+  <line x1="416" y1="244" x2="564" y2="244" stroke="#172554" stroke-width="2.5"/>
+  <line x1="416" y1="256" x2="564" y2="256" stroke="#172554" stroke-width="2.5"/>
+  <line x1="416" y1="268" x2="564" y2="268" stroke="#172554" stroke-width="2.5"/>
+  <line x1="416" y1="280" x2="564" y2="280" stroke="#172554" stroke-width="2.5"/>
+  <line x1="416" y1="292" x2="564" y2="292" stroke="#172554" stroke-width="2.5"/>
+  <line x1="416" y1="304" x2="564" y2="304" stroke="#172554" stroke-width="2.5"/>
+  <circle cx="490" cy="366" r="28" fill="#FAF7F0"/>
+  <rect x="580" y="220" width="180" height="180" fill="#FAF7F0" stroke="#172554" stroke-width="2"/>
+  <rect x="598" y="238" width="54" height="144" fill="#C9A45C"/>
+  <rect x="688" y="238" width="54" height="144" fill="#B65D3A"/>
+  <circle cx="670" cy="254" r="7" fill="#172554"/>
+  <circle cx="670" cy="282" r="7" fill="#172554"/>
+  <circle cx="670" cy="310" r="7" fill="#172554"/>
+  <circle cx="670" cy="338" r="7" fill="#172554"/>
+  <circle cx="670" cy="366" r="7" fill="#172554"/>
+  <rect x="40" y="400" width="180" height="180" fill="#FAF7F0" stroke="#172554" stroke-width="2"/>
+  <polygon points="40,400 220,400 130,490" fill="#8A9A78"/>
+  <polygon points="40,580 220,580 130,490" fill="#172554"/>
+  <polygon points="130,446 174,490 130,534 86,490" fill="#C9A45C" stroke="#FAF7F0" stroke-width="3"/>
+  <rect x="220" y="400" width="180" height="180" fill="#F2ECE0" stroke="#172554" stroke-width="2"/>
+  <path d="M 220 580 L 220 400 A 180 180 0 0 1 400 580 Z" fill="#172554"/>
+  <path d="M 220 580 L 220 460 A 120 120 0 0 1 340 580 Z" fill="#C9A45C"/>
+  <circle cx="355" cy="445" r="22" fill="#B65D3A"/>
+  <rect x="400" y="400" width="180" height="180" fill="#FAF7F0" stroke="#172554" stroke-width="2"/>
+  <polygon points="400,400 580,400 490,490" fill="#8A9A78"/>
+  <polygon points="400,580 580,580 490,490" fill="#172554"/>
+  <polygon points="490,446 534,490 490,534 446,490" fill="#C9A45C" stroke="#FAF7F0" stroke-width="3"/>
+  <rect x="580" y="400" width="180" height="180" fill="#F2ECE0" stroke="#172554" stroke-width="2"/>
+  <path d="M 580 580 L 580 400 A 180 180 0 0 1 760 580 Z" fill="#172554"/>
+  <path d="M 580 580 L 580 460 A 120 120 0 0 1 700 580 Z" fill="#C9A45C"/>
+  <circle cx="715" cy="445" r="22" fill="#B65D3A"/>
+  <rect x="40" y="580" width="180" height="180" fill="#F2ECE0" stroke="#172554" stroke-width="2"/>
+  <rect x="58" y="598" width="54" height="144" fill="#C9A45C"/>
+  <rect x="148" y="598" width="54" height="144" fill="#B65D3A"/>
+  <circle cx="130" cy="614" r="7" fill="#172554"/>
+  <circle cx="130" cy="642" r="7" fill="#172554"/>
+  <circle cx="130" cy="670" r="7" fill="#172554"/>
+  <circle cx="130" cy="698" r="7" fill="#172554"/>
+  <circle cx="130" cy="726" r="7" fill="#172554"/>
+  <rect x="220" y="580" width="180" height="180" fill="#FAF7F0" stroke="#172554" stroke-width="2"/>
+  <path d="M 220 760 A 90 90 0 0 1 400 760 Z" fill="#B65D3A"/>
+  <line x1="236" y1="592" x2="384" y2="592" stroke="#172554" stroke-width="2.5"/>
+  <line x1="236" y1="604" x2="384" y2="604" stroke="#172554" stroke-width="2.5"/>
+  <line x1="236" y1="616" x2="384" y2="616" stroke="#172554" stroke-width="2.5"/>
+  <line x1="236" y1="628" x2="384" y2="628" stroke="#172554" stroke-width="2.5"/>
+  <line x1="236" y1="640" x2="384" y2="640" stroke="#172554" stroke-width="2.5"/>
+  <line x1="236" y1="652" x2="384" y2="652" stroke="#172554" stroke-width="2.5"/>
+  <line x1="236" y1="664" x2="384" y2="664" stroke="#172554" stroke-width="2.5"/>
+  <circle cx="310" cy="726" r="28" fill="#FAF7F0"/>
+  <rect x="400" y="580" width="180" height="180" fill="#F2ECE0" stroke="#172554" stroke-width="2"/>
+  <rect x="418" y="598" width="54" height="144" fill="#C9A45C"/>
+  <rect x="508" y="598" width="54" height="144" fill="#B65D3A"/>
+  <circle cx="490" cy="614" r="7" fill="#172554"/>
+  <circle cx="490" cy="642" r="7" fill="#172554"/>
+  <circle cx="490" cy="670" r="7" fill="#172554"/>
+  <circle cx="490" cy="698" r="7" fill="#172554"/>
+  <circle cx="490" cy="726" r="7" fill="#172554"/>
+  <rect x="580" y="580" width="180" height="180" fill="#FAF7F0" stroke="#172554" stroke-width="2"/>
+  <path d="M 580 760 A 90 90 0 0 1 760 760 Z" fill="#B65D3A"/>
+  <line x1="596" y1="592" x2="744" y2="592" stroke="#172554" stroke-width="2.5"/>
+  <line x1="596" y1="604" x2="744" y2="604" stroke="#172554" stroke-width="2.5"/>
+  <line x1="596" y1="616" x2="744" y2="616" stroke="#172554" stroke-width="2.5"/>
+  <line x1="596" y1="628" x2="744" y2="628" stroke="#172554" stroke-width="2.5"/>
+  <line x1="596" y1="640" x2="744" y2="640" stroke="#172554" stroke-width="2.5"/>
+  <line x1="596" y1="652" x2="744" y2="652" stroke="#172554" stroke-width="2.5"/>
+  <line x1="596" y1="664" x2="744" y2="664" stroke="#172554" stroke-width="2.5"/>
+  <circle cx="670" cy="726" r="28" fill="#FAF7F0"/>
+  <rect x="24" y="24" width="752" height="752" fill="none" stroke="#172554" stroke-width="6"/>
+</svg>

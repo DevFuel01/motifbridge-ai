@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /auth/
+Disallow: /config/
+Disallow: /includes/
+Disallow: /database/
+Disallow: /storage/
+
+Sitemap: http://localhost/MotifBridgeAI/sitemap.xml

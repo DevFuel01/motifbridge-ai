@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Stepped Courtyard Architectural Study">
+  <title>Stepped Courtyard Architectural Study</title>
+  <rect width="800" height="800" fill="#FAF7F0"/>
+  <rect x="30" y="640" width="740" height="125" fill="#172554" stroke="#242424" stroke-width="8"/>
+  <polygon points="52.0,745 90.0,660 128.0,745" fill="#C9A45C" stroke="#242424" stroke-width="5"/>
+  <polygon points="140.0,745 178.0,660 216.0,745" fill="#B65D3A" stroke="#242424" stroke-width="5"/>
+  <polygon points="228.0,745 266.0,660 304.0,745" fill="#C9A45C" stroke="#242424" stroke-width="5"/>
+  <polygon points="316.0,745 354.0,660 392.0,745" fill="#B65D3A" stroke="#242424" stroke-width="5"/>
+  <polygon points="404.0,745 442.0,660 480.0,745" fill="#C9A45C" stroke="#242424" stroke-width="5"/>
+  <polygon points="492.0,745 530.0,660 568.0,745" fill="#B65D3A" stroke="#242424" stroke-width="5"/>
+  <polygon points="580.0,745 618.0,660 656.0,745" fill="#C9A45C" stroke="#242424" stroke-width="5"/>
+  <polygon points="668.0,745 706.0,660 744.0,745" fill="#B65D3A" stroke="#242424" stroke-width="5"/>
+  <polygon points="70,640 70,360 170,360 170,250 270,250 270,140 400,60 530,140 530,250 630,250 630,360 730,360 730,640" fill="#B65D3A" stroke="#242424" stroke-width="9" stroke-linejoin="miter"/>
+  <polygon points="120,640 120,400 215,400 215,295 305,295 305,195 400,130 495,195 495,295 585,295 585,400 680,400 680,640" fill="#FAF7F0" stroke="#242424" stroke-width="8"/>
+  <polygon points="175,640 175,445 260,445 260,345 340,345 340,255 400,210 460,255 460,345 540,345 540,445 625,445 625,640" fill="#C9A45C" stroke="#242424" stroke-width="8"/>
+  <rect x="290" y="395" width="220" height="245" fill="#172554" stroke="#242424" stroke-width="8"/>
+  <polygon points="400,425 480,520 400,615 320,520" fill="#FAF7F0" stroke="#242424" stroke-width="7"/>
+  <polygon points="400,460 448,520 400,580 352,520" fill="#B65D3A" stroke="#242424" stroke-width="6"/>
+  <circle cx="400" cy="520" r="20" fill="#C9A45C" stroke="#242424" stroke-width="5"/>
+  <polygon points="70,110 220,110 145,210" fill="#8A9A78" stroke="#242424" stroke-width="7"/>
+  <polygon points="730,110 580,110 655,210" fill="#8A9A78" stroke="#242424" stroke-width="7"/>
+  <rect x="195" y="480" width="68" height="125" fill="#8A9A78" stroke="#242424" stroke-width="6"/>
+  <rect x="537" y="480" width="68" height="125" fill="#8A9A78" stroke="#242424" stroke-width="6"/>
+  <rect x="24" y="24" width="752" height="752" fill="none" stroke="#242424" stroke-width="8"/>
+</svg>

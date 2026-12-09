@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Carved Relief Panel Geometry Study">
+  <title>Carved Relief Panel Geometry Study</title>
+  <rect width="800" height="800" fill="#3A261B"/>
+  <rect x="22" y="22" width="756" height="756" fill="#3A261B" stroke="#C9A45C" stroke-width="6"/>
+  <rect x="42" y="42" width="716" height="716" fill="none" stroke="#5A3A28" stroke-width="8"/>
+  <rect x="64" y="62" width="672" height="195" fill="#2A1A12" stroke="#C9A45C" stroke-width="4"/>
+  <polygon points="76.0,243 113.0,78 150.0,243" fill="#5A3A28" stroke="#C9A45C" stroke-width="3"/>
+  <polygon points="90.0,233 113.0,114 136.0,233" fill="#B65D3A"/>
+  <circle cx="113.0" cy="211" r="6" fill="#FAF7F0"/>
+  <polygon points="158.0,243 195.0,78 232.0,243" fill="#5A3A28" stroke="#C9A45C" stroke-width="3"/>
+  <polygon points="172.0,233 195.0,114 218.0,233" fill="#B65D3A"/>
+  <circle cx="195.0" cy="211" r="6" fill="#FAF7F0"/>
+  <polygon points="240.0,243 277.0,78 314.0,243" fill="#5A3A28" stroke="#C9A45C" stroke-width="3"/>
+  <polygon points="254.0,233 277.0,114 300.0,233" fill="#B65D3A"/>
+  <circle cx="277.0" cy="211" r="6" fill="#FAF7F0"/>
+  <polygon points="322.0,243 359.0,78 396.0,243" fill="#5A3A28" stroke="#C9A45C" stroke-width="3"/>
+  <polygon points="336.0,233 359.0,114 382.0,233" fill="#B65D3A"/>
+  <circle cx="359.0" cy="211" r="6" fill="#FAF7F0"/>
+  <polygon points="404.0,243 441.0,78 478.0,243" fill="#5A3A28" stroke="#C9A45C" stroke-width="3"/>
+  <polygon points="418.0,233 441.0,114 464.0,233" fill="#B65D3A"/>
+  <circle cx="441.0" cy="211" r="6" fill="#FAF7F0"/>
+  <polygon points="486.0,243 523.0,78 560.0,243" fill="#5A3A28" stroke="#C9A45C" stroke-width="3"/>
+  <polygon points="500.0,233 523.0,114 546.0,233" fill="#B65D3A"/>
+  <circle cx="523.0" cy="211" r="6" fill="#FAF7F0"/>
+  <polygon points="568.0,243 605.0,78 642.0,243" fill="#5A3A28" stroke="#C9A45C" stroke-width="3"/>
+  <polygon points="582.0,233 605.0,114 628.0,233" fill="#B65D3A"/>
+  <circle cx="605.0" cy="211" r="6" fill="#FAF7F0"/>
+  <polygon points="650.0,243 687.0,78 724.0,243" fill="#5A3A28" stroke="#C9A45C" stroke-width="3"/>
+  <polygon points="664.0,233 687.0,114 710.0,233" fill="#B65D3A"/>
+  <circle cx="687.0" cy="211" r="6" fill="#FAF7F0"/>
+  <rect x="64" y="295" width="672" height="210" fill="#2A1A12" stroke="#C9A45C" stroke-width="4"/>
+  <circle cx="190" cy="400.0" r="76" fill="#5A3A28" stroke="#C9A45C" stroke-width="5"/>
+  <line x1="190" y1="400.0" x2="262.0" y2="400.0" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="190" y1="400.0" x2="252.4" y2="436.0" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="190" y1="400.0" x2="226.0" y2="462.4" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="190" y1="400.0" x2="190.0" y2="472.0" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="190" y1="400.0" x2="154.0" y2="462.4" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="190" y1="400.0" x2="127.6" y2="436.0" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="190" y1="400.0" x2="118.0" y2="400.0" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="190" y1="400.0" x2="127.6" y2="364.0" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="190" y1="400.0" x2="154.0" y2="337.6" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="190" y1="400.0" x2="190.0" y2="328.0" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="190" y1="400.0" x2="226.0" y2="337.6" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="190" y1="400.0" x2="252.4" y2="364.0" stroke="#1E120C" stroke-width="3.5"/>
+  <polygon points="190,360.0 230,400.0 190,440.0 150,400.0" fill="#B65D3A" stroke="#FAF7F0" stroke-width="3"/>
+  <circle cx="190" cy="400.0" r="10" fill="#C9A45C"/>
+  <circle cx="400" cy="400.0" r="76" fill="#5A3A28" stroke="#C9A45C" stroke-width="5"/>
+  <line x1="400" y1="400.0" x2="472.0" y2="400.0" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="400" y1="400.0" x2="462.4" y2="436.0" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="400" y1="400.0" x2="436.0" y2="462.4" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="400" y1="400.0" x2="400.0" y2="472.0" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="400" y1="400.0" x2="364.0" y2="462.4" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="400" y1="400.0" x2="337.6" y2="436.0" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="400" y1="400.0" x2="328.0" y2="400.0" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="400" y1="400.0" x2="337.6" y2="364.0" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="400" y1="400.0" x2="364.0" y2="337.6" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="400" y1="400.0" x2="400.0" y2="328.0" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="400" y1="400.0" x2="436.0" y2="337.6" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="400" y1="400.0" x2="462.4" y2="364.0" stroke="#1E120C" stroke-width="3.5"/>
+  <polygon points="400,360.0 440,400.0 400,440.0 360,400.0" fill="#B65D3A" stroke="#FAF7F0" stroke-width="3"/>
+  <circle cx="400" cy="400.0" r="10" fill="#C9A45C"/>
+  <circle cx="610" cy="400.0" r="76" fill="#5A3A28" stroke="#C9A45C" stroke-width="5"/>
+  <line x1="610" y1="400.0" x2="682.0" y2="400.0" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="610" y1="400.0" x2="672.4" y2="436.0" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="610" y1="400.0" x2="646.0" y2="462.4" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="610" y1="400.0" x2="610.0" y2="472.0" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="610" y1="400.0" x2="574.0" y2="462.4" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="610" y1="400.0" x2="547.6" y2="436.0" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="610" y1="400.0" x2="538.0" y2="400.0" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="610" y1="400.0" x2="547.6" y2="364.0" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="610" y1="400.0" x2="574.0" y2="337.6" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="610" y1="400.0" x2="610.0" y2="328.0" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="610" y1="400.0" x2="646.0" y2="337.6" stroke="#1E120C" stroke-width="3.5"/>
+  <line x1="610" y1="400.0" x2="672.4" y2="364.0" stroke="#1E120C" stroke-width="3.5"/>
+  <polygon points="610,360.0 650,400.0 610,440.0 570,400.0" fill="#B65D3A" stroke="#FAF7F0" stroke-width="3"/>
+  <circle cx="610" cy="400.0" r="10" fill="#C9A45C"/>
+  <rect x="64" y="543" width="672" height="195" fill="#2A1A12" stroke="#C9A45C" stroke-width="4"/>
+  <polygon points="76.0,724 113.0,559 150.0,724" fill="#5A3A28" stroke="#C9A45C" stroke-width="3"/>
+  <polygon points="90.0,714 113.0,595 136.0,714" fill="#B65D3A"/>
+  <circle cx="113.0" cy="692" r="6" fill="#FAF7F0"/>
+  <polygon points="158.0,724 195.0,559 232.0,724" fill="#5A3A28" stroke="#C9A45C" stroke-width="3"/>
+  <polygon points="172.0,714 195.0,595 218.0,714" fill="#B65D3A"/>
+  <circle cx="195.0" cy="692" r="6" fill="#FAF7F0"/>
+  <polygon points="240.0,724 277.0,559 314.0,724" fill="#5A3A28" stroke="#C9A45C" stroke-width="3"/>
+  <polygon points="254.0,714 277.0,595 300.0,714" fill="#B65D3A"/>
+  <circle cx="277.0" cy="692" r="6" fill="#FAF7F0"/>
+  <polygon points="322.0,724 359.0,559 396.0,724" fill="#5A3A28" stroke="#C9A45C" stroke-width="3"/>
+  <polygon points="336.0,714 359.0,595 382.0,714" fill="#B65D3A"/>
+  <circle cx="359.0" cy="692" r="6" fill="#FAF7F0"/>
+  <polygon points="404.0,724 441.0,559 478.0,724" fill="#5A3A28" stroke="#C9A45C" stroke-width="3"/>
+  <polygon points="418.0,714 441.0,595 464.0,714" fill="#B65D3A"/>
+  <circle cx="441.0" cy="692" r="6" fill="#FAF7F0"/>
+  <polygon points="486.0,724 523.0,559 560.0,724" fill="#5A3A28" stroke="#C9A45C" stroke-width="3"/>
+  <polygon points="500.0,714 523.0,595 546.0,714" fill="#B65D3A"/>
+  <circle cx="523.0" cy="692" r="6" fill="#FAF7F0"/>
+  <polygon points="568.0,724 605.0,559 642.0,724" fill="#5A3A28" stroke="#C9A45C" stroke-width="3"/>
+  <polygon points="582.0,714 605.0,595 628.0,714" fill="#B65D3A"/>
+  <circle cx="605.0" cy="692" r="6" fill="#FAF7F0"/>
+  <polygon points="650.0,724 687.0,559 724.0,724" fill="#5A3A28" stroke="#C9A45C" stroke-width="3"/>
+  <polygon points="664.0,714 687.0,595 710.0,714" fill="#B65D3A"/>
+  <circle cx="687.0" cy="692" r="6" fill="#FAF7F0"/>
+</svg>

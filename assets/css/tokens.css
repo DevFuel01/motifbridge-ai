@@ -1,0 +1,286 @@
+/* ==========================================================================
+   MotifBridge AI — Design Tokens & Accessibility Themes
+   By DevFuel Technologies Ltd. | InnovArt 2027
+   ========================================================================== */
+
+:root {
+  /* Brand Palette */
+  --color-indigo: #172554;
+  --color-indigo-dark: #0F1A3D;
+  --color-indigo-soft: #243673;
+  --color-indigo-tint: #EEF1F8;
+
+  --color-cream: #FAF7F0;
+  --color-cream-deep: #F2ECE0;
+  --color-cream-border: #E5DDD0;
+
+  --color-terracotta: #B65D3A;
+  --color-terracotta-dark: #94482B;
+  --color-terracotta-tint: #F9EFEA;
+
+  --color-gold: #C9A45C;
+  --color-gold-dark: #9D7B36;
+  --color-gold-tint: #FBF6EC;
+
+  --color-charcoal: #242424;
+  --color-charcoal-muted: #525252;
+  --color-charcoal-subtle: #737373;
+
+  --color-sage: #8A9A78;
+  --color-sage-dark: #5F6F4F;
+  --color-sage-tint: #F1F4EE;
+
+  --color-white: #FFFFFF;
+  --color-danger: #B91C1C;
+  --color-danger-tint: #FEF2F2;
+  --color-warning: #A16207;
+  --color-warning-tint: #FEFCE8;
+
+  /* Semantic Tokens */
+  --bg-page: var(--color-cream);
+  --bg-surface: var(--color-white);
+  --bg-subtle: var(--color-cream-deep);
+  --bg-accent: var(--color-indigo);
+
+  --text-primary: var(--color-charcoal);
+  --text-heading: var(--color-indigo);
+  --text-secondary: var(--color-charcoal-muted);
+  --text-muted: var(--color-charcoal-subtle);
+  --text-on-dark: var(--color-cream);
+
+  --border-subtle: var(--color-cream-border);
+  --border-strong: #CFC4B2;
+
+  /* Typography */
+  --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --text-base: 16px;
+  --leading-body: 1.65;
+  --leading-tight: 1.2;
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(23, 37, 84, 0.05);
+  --shadow-sm: 0 4px 12px rgba(23, 37, 84, 0.06);
+  --shadow-md: 0 10px 30px rgba(23, 37, 84, 0.08);
+  --shadow-lg: 0 20px 50px rgba(23, 37, 84, 0.14);
+
+  /* Layout */
+  --container-max: 1280px;
+  --nav-height: 74px;
+  --transition-fast: 160ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --transition-base: 260ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Accessibility: Larger Interface Text */
+html[data-text-size="large"] {
+  --text-base: 18px;
+}
+
+html[data-text-size="xlarge"] {
+  --text-base: 20px;
+}
+
+/* Accessibility: High-Contrast Mode (WCAG AAA focused) */
+html[data-contrast="high"] {
+  --bg-page: #0B0B0B;
+  --bg-surface: #141414;
+  --bg-subtle: #1F1F1F;
+  --bg-accent: #000000;
+
+  --text-primary: #FFFFFF;
+  --text-heading: #FFD76B;
+  --text-secondary: #EAEAEA;
+  --text-muted: #D4D4D4;
+  --text-on-dark: #FFFFFF;
+
+  --color-indigo: #FFD76B;
+  --color-indigo-dark: #000000;
+  --color-indigo-tint: #262210;
+  --color-terracotta: #FF9466;
+  --color-terracotta-dark: #FFB08A;
+  --color-terracotta-tint: #2A1912;
+  --color-gold: #FFD76B;
+  --color-gold-dark: #FFE494;
+  --color-gold-tint: #26210E;
+  --color-sage: #B7E49E;
+  --color-sage-dark: #D4F7C0;
+  --color-sage-tint: #172413;
+  --color-warning: #FFE066;
+  --color-warning-tint: #262006;
+  --color-danger: #FF9999;
+  --color-danger-tint: #330D0D;
+  --color-cream: #0B0B0B;
+  --color-cream-deep: #1A1A1A;
+
+  --border-subtle: #FFFFFF;
+  --border-strong: #FFD76B;
+  --shadow-sm: none;
+  --shadow-md: none;
+  --shadow-lg: none;
+}
+
+html[data-contrast="high"] .notice-banner,
+html[data-contrast="high"] .notice-banner.warning,
+html[data-contrast="high"] .notice-banner.indigo,
+html[data-contrast="high"] .notice-banner.sage {
+  background: #1A1A1A !important;
+  color: #FFFFFF !important;
+  border: 2px solid #FFD76B !important;
+}
+
+html[data-contrast="high"] .badge {
+  background: #1F1F1F !important;
+  color: #FFD76B !important;
+  border: 1.5px solid #FFD76B !important;
+}
+
+html[data-contrast="high"] .btn-primary,
+html[data-contrast="high"] .btn-accent {
+  background: #FFD76B !important;
+  color: #000000 !important;
+  border: 2px solid #FFFFFF !important;
+  font-weight: 700;
+}
+
+html[data-contrast="high"] .btn-outline,
+html[data-contrast="high"] .btn-ghost {
+  border: 2px solid #FFFFFF !important;
+  color: #FFFFFF !important;
+  background: #000000 !important;
+}
+
+html[data-contrast="high"] .hero-canvas-card,
+html[data-contrast="high"] .card,
+html[data-contrast="high"] .studio-panel {
+  border-width: 2px !important;
+}
+
+/* Accessibility: Grayscale Presentation */
+html[data-grayscale="true"] body {
+  filter: grayscale(100%);
+}
+
+/* Accessibility: Standalone Reduced Motion Mode */
+html[data-reduced-motion="true"] *,
+html[data-reduced-motion="true"] *::before,
+html[data-reduced-motion="true"] *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+  scroll-behavior: auto !important;
+}
+
+/* Accessibility: Simplified Visual Presentation */
+html[data-simplified="true"] * {
+  animation: none !important;
+  transition: none !important;
+  box-shadow: none !important;
+}
+
+html[data-simplified="true"] .decorative-accent,
+html[data-simplified="true"] .hero-badge-float {
+  display: none !important;
+}
+
+html[data-simplified="true"] body {
+  line-height: 1.85;
+  letter-spacing: 0.015em;
+}
+
+/* Base Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: var(--text-base);
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  line-height: var(--leading-body);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .font-serif {
+  font-family: var(--font-serif);
+  color: var(--text-heading);
+  line-height: var(--leading-tight);
+  margin: 0 0 0.65em 0;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+p {
+  margin: 0 0 1em 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img, svg, canvas {
+  display: block;
+  max-width: 100%;
+}
+
+button, input, select, textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* Keyboard Focus Accessibility */
+:focus-visible {
+  outline: 3px solid var(--color-terracotta);
+  outline-offset: 2px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  z-index: 9999;
+  background: var(--color-indigo);
+  color: var(--color-cream);
+  padding: 10px 18px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  top: 12px;
+}

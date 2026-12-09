@@ -1,0 +1,20 @@
+# Environment and local secrets
+.env
+config/local.php
+
+# User uploads and runtime storage
+uploads/artworks/*
+!uploads/artworks/.gitkeep
+uploads/avatars/*
+!uploads/avatars/.gitkeep
+storage/rate_limits/*
+!storage/rate_limits/.gitkeep
+storage/logs/*
+!storage/logs/.gitkeep
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

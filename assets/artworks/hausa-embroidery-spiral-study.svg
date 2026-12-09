@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Spiral and Knot Embroidery Study">
+  <title>Spiral and Knot Embroidery Study</title>
+  <rect width="800" height="800" fill="#172554"/>
+  <rect x="24" y="24" width="752" height="752" fill="none" stroke="#C9A45C" stroke-width="5"/>
+  <rect x="40" y="40" width="720" height="720" fill="none" stroke="#FAF7F0" stroke-width="2" stroke-dasharray="8 5"/>
+  <g transform="rotate(0 400 400)">
+  <polygon points="400,295 320,90 480,90" fill="none" stroke="#C9A45C" stroke-width="5"/>
+  <line x1="326.0" y1="105.0" x2="474.0" y2="105.0" stroke="#FAF7F0" stroke-width="3.2"/>
+  <line x1="333.8" y1="125.0" x2="466.2" y2="125.0" stroke="#C9A45C" stroke-width="3.2"/>
+  <line x1="341.6" y1="145.0" x2="458.4" y2="145.0" stroke="#FAF7F0" stroke-width="3.2"/>
+  <line x1="349.4" y1="165.0" x2="450.6" y2="165.0" stroke="#C9A45C" stroke-width="3.2"/>
+  <line x1="357.2" y1="185.0" x2="442.8" y2="185.0" stroke="#FAF7F0" stroke-width="3.2"/>
+  <line x1="365.0" y1="205.0" x2="435.0" y2="205.0" stroke="#C9A45C" stroke-width="3.2"/>
+  <line x1="372.8" y1="225.0" x2="427.2" y2="225.0" stroke="#FAF7F0" stroke-width="3.2"/>
+  <line x1="380.6" y1="245.0" x2="419.4" y2="245.0" stroke="#C9A45C" stroke-width="3.2"/>
+  <line x1="388.4" y1="265.0" x2="411.6" y2="265.0" stroke="#FAF7F0" stroke-width="3.2"/>
+  <circle cx="190" cy="190" r="13" fill="none" stroke="#FAF7F0" stroke-width="3" stroke-dasharray="none"/>
+  <circle cx="190" cy="190" r="26" fill="none" stroke="#C9A45C" stroke-width="3" stroke-dasharray="10 4"/>
+  <circle cx="190" cy="190" r="39" fill="none" stroke="#FAF7F0" stroke-width="3" stroke-dasharray="none"/>
+  <circle cx="190" cy="190" r="52" fill="none" stroke="#C9A45C" stroke-width="3" stroke-dasharray="10 4"/>
+  <circle cx="190" cy="190" r="65" fill="none" stroke="#FAF7F0" stroke-width="3" stroke-dasharray="none"/>
+  <circle cx="190" cy="190" r="6" fill="#B65D3A"/>
+  <circle cx="610" cy="190" r="13" fill="none" stroke="#FAF7F0" stroke-width="3" stroke-dasharray="none"/>
+  <circle cx="610" cy="190" r="26" fill="none" stroke="#C9A45C" stroke-width="3" stroke-dasharray="10 4"/>
+  <circle cx="610" cy="190" r="39" fill="none" stroke="#FAF7F0" stroke-width="3" stroke-dasharray="none"/>
+  <circle cx="610" cy="190" r="52" fill="none" stroke="#C9A45C" stroke-width="3" stroke-dasharray="10 4"/>
+  <circle cx="610" cy="190" r="65" fill="none" stroke="#FAF7F0" stroke-width="3" stroke-dasharray="none"/>
+  <circle cx="610" cy="190" r="6" fill="#B65D3A"/>
+  </g>
+  <g transform="rotate(90 400 400)">
+  <polygon points="400,295 320,90 480,90" fill="none" stroke="#C9A45C" stroke-width="5"/>
+  <line x1="326.0" y1="105.0" x2="474.0" y2="105.0" stroke="#FAF7F0" stroke-width="3.2"/>
+  <line x1="333.8" y1="125.0" x2="466.2" y2="125.0" stroke="#C9A45C" stroke-width="3.2"/>
+  <line x1="341.6" y1="145.0" x2="458.4" y2="145.0" stroke="#FAF7F0" stroke-width="3.2"/>
+  <line x1="349.4" y1="165.0" x2="450.6" y2="165.0" stroke="#C9A45C" stroke-width="3.2"/>
+  <line x1="357.2" y1="185.0" x2="442.8" y2="185.0" stroke="#FAF7F0" stroke-width="3.2"/>
+  <line x1="365.0" y1="205.0" x2="435.0" y2="205.0" stroke="#C9A45C" stroke-width="3.2"/>
+  <line x1="372.8" y1="225.0" x2="427.2" y2="225.0" stroke="#FAF7F0" stroke-width="3.2"/>
+  <line x1="380.6" y1="245.0" x2="419.4" y2="245.0" stroke="#C9A45C" stroke-width="3.2"/>
+  <line x1="388.4" y1="265.0" x2="411.6" y2="265.0" stroke="#FAF7F0" stroke-width="3.2"/>
+  <circle cx="190" cy="190" r="13" fill="none" stroke="#FAF7F0" stroke-width="3" stroke-dasharray="none"/>
+  <circle cx="190" cy="190" r="26" fill="none" stroke="#C9A45C" stroke-width="3" stroke-dasharray="10 4"/>
+  <circle cx="190" cy="190" r="39" fill="none" stroke="#FAF7F0" stroke-width="3" stroke-dasharray="none"/>
+  <circle cx="190" cy="190" r="52" fill="none" stroke="#C9A45C" stroke-width="3" stroke-dasharray="10 4"/>
+  <circle cx="190" cy="190" r="65" fill="none" stroke="#FAF7F0" stroke-width="3" stroke-dasharray="none"/>
+  <circle cx="190" cy="190" r="6" fill="#B65D3A"/>
+  <circle cx="610" cy="190" r="13" fill="none" stroke="#FAF7F0" stroke-width="3" stroke-dasharray="none"/>
+  <circle cx="610" cy="190" r="26" fill="none" stroke="#C9A45C" stroke-width="3" stroke-dasharray="10 4"/>
+  <circle cx="610" cy="190" r="39" fill="none" stroke="#FAF7F0" stroke-width="3" stroke-dasharray="none"/>
+  <circle cx="610" cy="190" r="52" fill="none" stroke="#C9A45C" stroke-width="3" stroke-dasharray="10 4"/>
+  <circle cx="610" cy="190" r="65" fill="none" stroke="#FAF7F0" stroke-width="3" stroke-dasharray="none"/>
+  <circle cx="610" cy="190" r="6" fill="#B65D3A"/>
+  </g>
+  <g transform="rotate(180 400 400)">
+  <polygon points="400,295 320,90 480,90" fill="none" stroke="#C9A45C" stroke-width="5"/>
+  <line x1="326.0" y1="105.0" x2="474.0" y2="105.0" stroke="#FAF7F0" stroke-width="3.2"/>
+  <line x1="333.8" y1="125.0" x2="466.2" y2="125.0" stroke="#C9A45C" stroke-width="3.2"/>
+  <line x1="341.6" y1="145.0" x2="458.4" y2="145.0" stroke="#FAF7F0" stroke-width="3.2"/>
+  <line x1="349.4" y1="165.0" x2="450.6" y2="165.0" stroke="#C9A45C" stroke-width="3.2"/>
+  <line x1="357.2" y1="185.0" x2="442.8" y2="185.0" stroke="#FAF7F0" stroke-width="3.2"/>
+  <line x1="365.0" y1="205.0" x2="435.0" y2="205.0" stroke="#C9A45C" stroke-width="3.2"/>
+  <line x1="372.8" y1="225.0" x2="427.2" y2="225.0" stroke="#FAF7F0" stroke-width="3.2"/>
+  <line x1="380.6" y1="245.0" x2="419.4" y2="245.0" stroke="#C9A45C" stroke-width="3.2"/>
+  <line x1="388.4" y1="265.0" x2="411.6" y2="265.0" stroke="#FAF7F0" stroke-width="3.2"/>
+  <circle cx="190" cy="190" r="13" fill="none" stroke="#FAF7F0" stroke-width="3" stroke-dasharray="none"/>
+  <circle cx="190" cy="190" r="26" fill="none" stroke="#C9A45C" stroke-width="3" stroke-dasharray="10 4"/>
+  <circle cx="190" cy="190" r="39" fill="none" stroke="#FAF7F0" stroke-width="3" stroke-dasharray="none"/>
+  <circle cx="190" cy="190" r="52" fill="none" stroke="#C9A45C" stroke-width="3" stroke-dasharray="10 4"/>
+  <circle cx="190" cy="190" r="65" fill="none" stroke="#FAF7F0" stroke-width="3" stroke-dasharray="none"/>
+  <circle cx="190" cy="190" r="6" fill="#B65D3A"/>
+  <circle cx="610" cy="190" r="13" fill="none" stroke="#FAF7F0" stroke-width="3" stroke-dasharray="none"/>
+  <circle cx="610" cy="190" r="26" fill="none" stroke="#C9A45C" stroke-width="3" stroke-dasharray="10 4"/>
+  <circle cx="610" cy="190" r="39" fill="none" stroke="#FAF7F0" stroke-width="3" stroke-dasharray="none"/>
+  <circle cx="610" cy="190" r="52" fill="none" stroke="#C9A45C" stroke-width="3" stroke-dasharray="10 4"/>
+  <circle cx="610" cy="190" r="65" fill="none" stroke="#FAF7F0" stroke-width="3" stroke-dasharray="none"/>
+  <circle cx="610" cy="190" r="6" fill="#B65D3A"/>
+  </g>
+  <g transform="rotate(270 400 400)">
+  <polygon points="400,295 320,90 480,90" fill="none" stroke="#C9A45C" stroke-width="5"/>
+  <line x1="326.0" y1="105.0" x2="474.0" y2="105.0" stroke="#FAF7F0" stroke-width="3.2"/>
+  <line x1="333.8" y1="125.0" x2="466.2" y2="125.0" stroke="#C9A45C" stroke-width="3.2"/>
+  <line x1="341.6" y1="145.0" x2="458.4" y2="145.0" stroke="#FAF7F0" stroke-width="3.2"/>
+  <line x1="349.4" y1="165.0" x2="450.6" y2="165.0" stroke="#C9A45C" stroke-width="3.2"/>
+  <line x1="357.2" y1="185.0" x2="442.8" y2="185.0" stroke="#FAF7F0" stroke-width="3.2"/>
+  <line x1="365.0" y1="205.0" x2="435.0" y2="205.0" stroke="#C9A45C" stroke-width="3.2"/>
+  <line x1="372.8" y1="225.0" x2="427.2" y2="225.0" stroke="#FAF7F0" stroke-width="3.2"/>
+  <line x1="380.6" y1="245.0" x2="419.4" y2="245.0" stroke="#C9A45C" stroke-width="3.2"/>
+  <line x1="388.4" y1="265.0" x2="411.6" y2="265.0" stroke="#FAF7F0" stroke-width="3.2"/>
+  <circle cx="190" cy="190" r="13" fill="none" stroke="#FAF7F0" stroke-width="3" stroke-dasharray="none"/>
+  <circle cx="190" cy="190" r="26" fill="none" stroke="#C9A45C" stroke-width="3" stroke-dasharray="10 4"/>
+  <circle cx="190" cy="190" r="39" fill="none" stroke="#FAF7F0" stroke-width="3" stroke-dasharray="none"/>
+  <circle cx="190" cy="190" r="52" fill="none" stroke="#C9A45C" stroke-width="3" stroke-dasharray="10 4"/>
+  <circle cx="190" cy="190" r="65" fill="none" stroke="#FAF7F0" stroke-width="3" stroke-dasharray="none"/>
+  <circle cx="190" cy="190" r="6" fill="#B65D3A"/>
+  <circle cx="610" cy="190" r="13" fill="none" stroke="#FAF7F0" stroke-width="3" stroke-dasharray="none"/>
+  <circle cx="610" cy="190" r="26" fill="none" stroke="#C9A45C" stroke-width="3" stroke-dasharray="10 4"/>
+  <circle cx="610" cy="190" r="39" fill="none" stroke="#FAF7F0" stroke-width="3" stroke-dasharray="none"/>
+  <circle cx="610" cy="190" r="52" fill="none" stroke="#C9A45C" stroke-width="3" stroke-dasharray="10 4"/>
+  <circle cx="610" cy="190" r="65" fill="none" stroke="#FAF7F0" stroke-width="3" stroke-dasharray="none"/>
+  <circle cx="610" cy="190" r="6" fill="#B65D3A"/>
+  </g>
+  <rect x="318" y="318" width="164" height="164" fill="#0F1A3D" stroke="#C9A45C" stroke-width="5"/>
+  <polygon points="400,300 500,400 400,500 300,400" fill="none" stroke="#FAF7F0" stroke-width="4"/>
+  <rect x="384" y="384" width="32" height="32" fill="none" stroke="#FAF7F0" stroke-width="2.5" transform="rotate(45 400 400)"/>
+  <rect x="368" y="368" width="64" height="64" fill="none" stroke="#C9A45C" stroke-width="2.5" transform="rotate(45 400 400)"/>
+  <rect x="352" y="352" width="96" height="96" fill="none" stroke="#FAF7F0" stroke-width="2.5" transform="rotate(45 400 400)"/>
+  <rect x="336" y="336" width="128" height="128" fill="none" stroke="#C9A45C" stroke-width="2.5" transform="rotate(45 400 400)"/>
+  <circle cx="400" cy="400" r="10" fill="#C9A45C"/>
+</svg>

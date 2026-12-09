@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Faceted Sculptural Planes Study">
+  <title>Faceted Sculptural Planes Study</title>
+  <rect width="800" height="800" fill="#FAF7F0"/>
+  <rect x="24" y="24" width="752" height="752" fill="none" stroke="#242424" stroke-width="6"/>
+  <polygon points="400,72 620,190 570,680 400,740 230,680 180,190" fill="#172554" stroke="#242424" stroke-width="7"/>
+  <polygon points="400,72 620,190 570,680 400,740" fill="#0F1A3D"/>
+  <polygon points="400,104 560,190 400,260 240,190" fill="#C9A45C" stroke="#242424" stroke-width="5"/>
+  <polygon points="400,136 500,190 400,230 300,190" fill="#B65D3A" stroke="#242424" stroke-width="4"/>
+  <polygon points="235,280 385,320 360,480 250,430" fill="#FAF7F0" stroke="#242424" stroke-width="5"/>
+  <polygon points="565,280 415,320 440,480 550,430" fill="#EDE6D6" stroke="#242424" stroke-width="5"/>
+  <polygon points="275,335 350,355 340,415 280,395" fill="#172554" stroke="#C9A45C" stroke-width="3"/>
+  <polygon points="525,335 450,355 460,415 520,395" fill="#172554" stroke="#C9A45C" stroke-width="3"/>
+  <polygon points="400,260 426,540 400,660 374,540" fill="#C9A45C" stroke="#242424" stroke-width="5"/>
+  <line x1="265" y1="515" x2="355" y2="525" stroke="#FAF7F0" stroke-width="5"/>
+  <line x1="535" y1="515" x2="445" y2="525" stroke="#FAF7F0" stroke-width="5"/>
+  <line x1="265" y1="543" x2="355" y2="553" stroke="#FAF7F0" stroke-width="5"/>
+  <line x1="535" y1="543" x2="445" y2="553" stroke="#FAF7F0" stroke-width="5"/>
+  <line x1="265" y1="571" x2="355" y2="581" stroke="#FAF7F0" stroke-width="5"/>
+  <line x1="535" y1="571" x2="445" y2="581" stroke="#FAF7F0" stroke-width="5"/>
+  <line x1="265" y1="599" x2="355" y2="609" stroke="#FAF7F0" stroke-width="5"/>
+  <line x1="535" y1="599" x2="445" y2="609" stroke="#FAF7F0" stroke-width="5"/>
+  <line x1="265" y1="627" x2="355" y2="637" stroke="#FAF7F0" stroke-width="5"/>
+  <line x1="535" y1="627" x2="445" y2="637" stroke="#FAF7F0" stroke-width="5"/>
+  <polygon points="48,48 160,48 48,160" fill="#B65D3A"/>
+  <polygon points="752,48 640,48 752,160" fill="#B65D3A"/>
+  <polygon points="48,752 160,752 48,640" fill="#8A9A78"/>
+  <polygon points="752,752 640,752 752,640" fill="#8A9A78"/>
+</svg>
