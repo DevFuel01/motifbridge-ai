@@ -6,11 +6,9 @@
 SET NAMES utf8mb4;
 SET FOREIGN_KEY_CHECKS = 0;
 
-CREATE DATABASE IF NOT EXISTS `motifbridge_ai`
-  CHARACTER SET utf8mb4
-  COLLATE utf8mb4_unicode_ci;
-
-USE `motifbridge_ai`;
+-- Import Note:
+-- On cPanel / phpMyAdmin: select your target database (e.g. `devfuelc_innovart`) first, then import this file directly.
+-- Locally via CLI: run `php database/seed.php`, which automatically creates & selects your configured database first.
 
 DROP TABLE IF EXISTS `app_settings`;
 DROP TABLE IF EXISTS `admin_audit_logs`;

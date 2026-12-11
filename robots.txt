@@ -8,4 +8,4 @@ Disallow: /includes/
 Disallow: /database/
 Disallow: /storage/
 
-Sitemap: http://localhost/MotifBridgeAI/sitemap.xml
+Sitemap: http://innovart.devfuel.com.ng/sitemap.xml
