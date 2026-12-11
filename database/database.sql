@@ -606,8 +606,8 @@ INSERT INTO `users` (`id`, `full_name`, `display_name`, `email`, `password_hash`
 INSERT INTO `app_settings` (`setting_key`, `setting_value`, `description`, `updated_by`) VALUES
 ('max_upload_mb', '8', 'Maximum allowed image upload file size in megabytes (1-15 MB).', 2),
 ('ai_rate_limit_max', '15', 'Maximum AI API requests per sliding 5-minute window per user/IP.', 2),
-('ai_daily_user_quota', '60', 'Maximum live AI API requests per user per 24 hours.', 2),
-('ai_cache_ttl_seconds', '1800', 'Server-side AI result cache time-to-live in seconds.', 2),
+('ai_daily_user_quota', '30', 'Maximum live AI API requests per user/IP per 24 hours.', 2),
+('ai_cache_ttl_seconds', '86400', 'Server-side AI result cache time-to-live in seconds (24h default, max 7 days).', 2),
 ('community_uploads_enabled', '1', 'Allow authenticated creators to submit community gallery artworks (1=enabled, 0=paused).', 2),
 ('maintenance_banner', '', 'Optional informational system notice displayed when non-empty.', 2);
 

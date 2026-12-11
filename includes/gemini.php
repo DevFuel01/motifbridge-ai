@@ -58,6 +58,14 @@ function mb_gemini_interaction(array $inputParts, string $systemInstruction, arr
     if (function_exists('mb_ai_check_daily_quota')) {
         $quota = mb_ai_check_daily_quota();
         if (!$quota['allowed']) {
+            if ($cacheKey !== null && function_exists('mb_ai_cache_get_stale')) {
+                $stale = mb_ai_cache_get_stale($cacheKey);
+                if ($stale !== null) {
+                    $elapsedMs = (int)round((hrtime(true) - $tStart) / 1e6);
+                    mb_log_ai_usage($endpoint, $stale['model'], 'cached', $elapsedMs, true, 'STALE_QUOTA_FALLBACK', $lang);
+                    return ['ok' => true, 'cached' => true, 'model' => $stale['model'], 'response_time_ms' => $elapsedMs, 'data' => $stale['data']];
+                }
+            }
             mb_log_ai_usage($endpoint, null, 'quota_exceeded', 0, false, 'DAILY_QUOTA_EXCEEDED', $lang);
             return [
                 'ok'     => false,
@@ -112,6 +120,20 @@ function mb_gemini_interaction(array $inputParts, string $systemInstruction, arr
     }
 
     $elapsedMs = (int)round((hrtime(true) - $tStart) / 1e6);
+    // Stale-while-unavailable fallback: serve previously verified Gemini output if upstream temporarily fails
+    if ($cacheKey !== null && function_exists('mb_ai_cache_get_stale')) {
+        $stale = mb_ai_cache_get_stale($cacheKey);
+        if ($stale !== null) {
+            mb_log_ai_usage($endpoint, $stale['model'], 'cached', $elapsedMs, true, 'STALE_UPSTREAM_FALLBACK', $lang);
+            return [
+                'ok'               => true,
+                'cached'           => true,
+                'model'            => $stale['model'],
+                'response_time_ms' => $elapsedMs,
+                'data'             => $stale['data'],
+            ];
+        }
+    }
     mb_log_ai_usage($endpoint, $primary, 'error', $elapsedMs, false, (string)($lastError['code'] ?? 'API_ERROR'), $lang);
     return $lastError;
 }
@@ -802,9 +824,13 @@ PROMPT;
         $parts[] = ['type' => 'image', 'data' => $base64Image, 'mime_type' => $mimeType];
     }
 
+    // Cache first-turn text prompts (like studio quick-brief pills) so repeated judge clicks are instant & zero-quota
+    $cacheKey = (empty($history) && $base64Image === null)
+        ? hash('sha256', 'assistant|' . strtolower(trim($message)) . '|' . $activeSection . '|' . $lang)
+        : null;
     return mb_gemini_interaction($parts, $systemInstruction, $schema, 0.55, [
         'endpoint'  => 'assistant',
         'language'  => $lang,
-        'cache_key' => null,
+        'cache_key' => $cacheKey,
     ]);
 }

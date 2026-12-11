@@ -187,7 +187,7 @@ function mb_ai_check_daily_quota(): array
 }
 
 /**
- * Server-side AI cache lookup by SHA-256 key.
+ * Server-side AI cache lookup by SHA-256 key (active TTL entries).
  */
 function mb_ai_cache_get(string $cacheKey): ?array
 {
@@ -211,11 +211,36 @@ function mb_ai_cache_get(string $cacheKey): ?array
 }
 
 /**
- * Store a successful AI result in server-side cache with TTL from app_settings.
+ * Stale-while-unavailable cache fallback: if upstream AI is temporarily busy or quota-capped,
+ * reuse a previously stored real Gemini response for the exact same prompt/image hash.
+ */
+function mb_ai_cache_get_stale(string $cacheKey): ?array
+{
+    try {
+        $stmt = mb_db()->prepare(
+            'SELECT model, response_json FROM ai_cache WHERE cache_key = :ck LIMIT 1'
+        );
+        $stmt->execute([':ck' => $cacheKey]);
+        $row = $stmt->fetch();
+        if (!$row) {
+            return null;
+        }
+        $decoded = json_decode((string)$row['response_json'], true);
+        if (!is_array($decoded)) {
+            return null;
+        }
+        return ['model' => (string)$row['model'], 'data' => $decoded];
+    } catch (Throwable $e) {
+        return null;
+    }
+}
+
+/**
+ * Store a successful AI result in server-side cache with TTL from app_settings (default 24h).
  */
 function mb_ai_cache_set(string $cacheKey, string $endpoint, string $model, array $data): void
 {
-    $ttl = max(60, (int)mb_get_app_setting('ai_cache_ttl_seconds', 1800));
+    $ttl = max(60, min(604800, (int)mb_get_app_setting('ai_cache_ttl_seconds', 86400)));
     try {
         $stmt = mb_db()->prepare(
             'INSERT INTO ai_cache (cache_key, endpoint, model, response_json, expires_at)

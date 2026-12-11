@@ -39,6 +39,7 @@ if (mb_gemini_is_configured()) {
         mb_json_response([
             'ok'        => true,
             'ai_status' => 'live',
+            'cached'    => (bool)($res['cached'] ?? false),
             'language'  => $lang,
             'provider'  => 'Google Gemini API (' . $res['model'] . ')',
             'assistant' => $res['data'],

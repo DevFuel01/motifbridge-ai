@@ -230,6 +230,7 @@ $csrf = mb_csrf_token();
                 <input type="hidden" name="_csrf" id="adm-backup-csrf" value="<?= htmlspecialchars($csrf, ENT_QUOTES, 'UTF-8') ?>">
                 <button type="submit" class="adm-btn adm-btn-gold">Download Full .SQL Database Backup</button>
               </form>
+              <button type="button" id="btn-adm-warm-cache" class="adm-btn adm-btn-primary">Warm Demo AI Cache</button>
               <button type="button" id="btn-adm-clear-cache" class="adm-btn adm-btn-outline">Clear AI Response Cache</button>
             </div>
           </div>
@@ -241,7 +242,7 @@ $csrf = mb_csrf_token();
                 <div class="adm-field"><label for="set-upload-mb">Max Upload Size (MB, 1–15)</label><input type="number" id="set-upload-mb" min="1" max="15"></div>
                 <div class="adm-field"><label for="set-rate-max">AI Rate Limit / 5 min</label><input type="number" id="set-rate-max" min="3" max="120"></div>
                 <div class="adm-field"><label for="set-daily-quota">Daily AI Quota / User</label><input type="number" id="set-daily-quota" min="5" max="500"></div>
-                <div class="adm-field"><label for="set-cache-ttl">AI Cache TTL (seconds)</label><input type="number" id="set-cache-ttl" min="60" max="86400"></div>
+                <div class="adm-field"><label for="set-cache-ttl">AI Cache TTL (seconds, up to 7d)</label><input type="number" id="set-cache-ttl" min="60" max="604800"></div>
               </div>
               <div class="adm-field">
                 <label for="set-uploads-en">Community Uploads</label>

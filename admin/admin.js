@@ -456,6 +456,22 @@
     } catch (err) { toast(err.message, true); }
   });
 
+  document.getElementById('btn-adm-warm-cache')?.addEventListener('click', async (e) => {
+    const btn = e.currentTarget;
+    btn.disabled = true;
+    const orig = btn.textContent;
+    btn.textContent = 'Warming Demo Cache…';
+    try {
+      const res = await req('../api/admin/system.php', { method: 'POST', body: { action: 'warm_ai_cache' } });
+      toast(res.message);
+      loadSystem();
+    } catch (err) { toast(err.message, true); }
+    finally {
+      btn.disabled = false;
+      btn.textContent = orig;
+    }
+  });
+
   document.getElementById('btn-adm-clear-cache')?.addEventListener('click', async () => {
     try {
       const res = await req('../api/admin/system.php', { method: 'POST', body: { action: 'clear_ai_cache' } });

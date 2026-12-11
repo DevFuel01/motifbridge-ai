@@ -77,12 +77,58 @@ try {
             mb_json_response(['ok' => true, 'message' => "Cleared {$deleted} cached AI responses."]);
         }
 
+        if ($action === 'warm_ai_cache') {
+            if (!mb_gemini_is_configured()) {
+                mb_json_error('Configure GEMINI_API_KEY on the server before warming the AI cache.', 422);
+            }
+            $warmResults = [];
+            $r1 = mb_gemini_creative_assistant(
+                'I want to create an elegant indigo and gold pattern for a fashion collection.',
+                [],
+                'studio',
+                'Pattern Studio active: grid_based, indigo_cream, four_way',
+                null,
+                null,
+                'en'
+            );
+            $warmResults['assistant_fashion_brief'] = $r1['ok'] ? (!empty($r1['cached']) ? 'already_cached' : 'warmed_live') : ($r1['code'] ?? 'failed');
+
+            $r2 = mb_gemini_creative_coach(
+                'ask',
+                'How can I create a repeating geometric textile pattern?',
+                'pattern_design',
+                'beginner',
+                null,
+                null,
+                '',
+                'en'
+            );
+            $warmResults['coach_repeating_pattern'] = $r2['ok'] ? (!empty($r2['cached']) ? 'already_cached' : 'warmed_live') : ($r2['code'] ?? 'failed');
+
+            $r3 = mb_gemini_suggest_remix(
+                'Indigo Compartment Lattice Study',
+                'Geometric heritage-inspired pattern study',
+                null,
+                null,
+                'en'
+            );
+            $warmResults['remix_indigo_directions'] = $r3['ok'] ? (!empty($r3['cached']) ? 'already_cached' : 'warmed_live') : ($r3['code'] ?? 'failed');
+
+            $okCount = count(array_filter($warmResults, static fn ($v) => in_array($v, ['warmed_live', 'already_cached'], true)));
+            mb_log_admin_audit($admin['id'], 'ai_cache_warmed', 'system', null, $warmResults);
+            mb_json_response([
+                'ok'      => true,
+                'results' => $warmResults,
+                'message' => "Demo AI cache warmed: {$okCount}/3 core demo prompts ready for instant zero-quota playback.",
+            ]);
+        }
+
         if ($action === 'save_settings') {
             $allowed = [
                 'max_upload_mb'             => [1, 15],
                 'ai_rate_limit_max'         => [3, 120],
                 'ai_daily_user_quota'       => [5, 500],
-                'ai_cache_ttl_seconds'      => [60, 86400],
+                'ai_cache_ttl_seconds'      => [60, 604800],
                 'community_uploads_enabled' => [0, 1],
             ];
             $in = is_array($body['settings'] ?? null) ? $body['settings'] : $body;
